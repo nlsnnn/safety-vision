@@ -1,0 +1,14 @@
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    restart: always
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        - VITE_BASE_API_URL=${VITE_BASE_API_URL}
+    ports:
+      - "80:80"
