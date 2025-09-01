@@ -10,6 +10,7 @@ ultralytics = "^8.3.182"
 python-multipart = "^0.0.20"
 fastapi = { extras = ["standard"], version = "^0.116.1" }
 uvicorn = "^0.35.0"
+pydantic-settings = "^2.10.1"
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
